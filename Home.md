@@ -16,3 +16,21 @@ End:
 根节点 `Progress` 和 `End` 下均为若干行脚本行，每个脚本行的执行间隔默认会延迟节点 `Interval` 下设置的默认延迟的刻数。
 
 脚本行与脚本的配置请参考 Wiki 的其他页。
+
+用以参考的完整配置：
+```yaml
+Interval: 4
+Progress:
+- 'Material DIAMOND_HOE --CustomModelData 10101'
+- 'CustomModelData 10102'
+- 'CustomModelData 10103'
+- 'CustomModelData 10104'
+- 'CustomModelData 10105'
+- 'CustomModelData 10106'
+- 'CustomModelData 10107'
+- 'CustomModelData 10108'
+- 'CustomModelData 10109'
+- 'CustomModelData 10110'
+End:
+- 'Material DIAMOND_HOE --CustomModelData 10100'
+```
