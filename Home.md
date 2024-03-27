@@ -10,12 +10,18 @@ Rain Animation 是一款由 小明（QQ：1360197420） 独立开发的一款完
 
 ```yaml
 Interval: 4 # 默认脚本行间隔
+type: HEAD
 Progress:
 - '....'
 - '....'
 End:
 - '....'
 ```
+
+`type` 为脚本类型, 下面是可用的脚本类型
+- MAIN_HAND
+- HEAD
+- TEXT_DISPLAY
 
 根节点 `Progress` 和 `End` 下均为若干行脚本行，每个脚本行的执行间隔默认会延迟节点 `Interval` 下设置的默认延迟的刻数。
 
